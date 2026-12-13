@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Pucuk Rupa Rumah Tenun Kampung Bandar</title>
+    <link rel="icon" type="image/png" href="images/PucukRupa.png">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand">
+                <div class="logo-circle">
+                    <img src="images/PucukRupa.png" alt="Logo Pucuk Rupa">
+                </div>
+                <span class="brand-name">Pucuk Rupa</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Beranda</a>
+                <a href="pages/koleksi.html">Koleksi Tenun</a>
+                <a href="pages/keunggulan.html">Keunggulan</a>
+                <a href="pages/testimoni.html">Testimoni</a>
+                <a href="pages/cara-pesan.html">Cara Pesan</a>
+                <a href="pages/lokasi.html">Lokasi</a>
+            </nav>
+
+            <div class="menu-toggle" id="menuToggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="tagline">
+                    <span class="line"></span>
+                    <span>WARISAN KAMPUNG BANDAR PEKANBARU</span>
+                </div>
+
+                <h1>
+                    Temukan Keindahan <br>
+                    Tenun Melayu di <span class="highlight">Pucuk Rupa!</span>
+                </h1>
+
+                <p class="hero-desc">
+                    Bawa pulang mahakarya warisan budaya Riau untuk momen istimewa. Dari motif klasik Pucuk Rebung, Siku Keluang, hingga selendang songket benang emas pilihan.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="pages/koleksi.html" class="btn btn-primary">Lihat Koleksi Tenun</a>
+                    <a href="pages/cara-pesan.html" class="btn btn-outline">
+                        Pesan <i class='bx bxl-instagram'></i>
+                    </a>
+                </div>
+
+                <div class="hero-badges">
+                    <div class="badge-item">
+                        <i class='bx bx-check-shield'></i>
+                        <span>100% Tenun Asli</span>
+                    </div>
+                    <div class="badge-item">
+                        <i class='bx bxl-instagram'></i>
+                        <span>Fast Response via DM</span>
+                    </div>
+                    <div class="badge-item">
+                        <i class='bx bx-package'></i>
+                        <span>Ready & Pre-Order</span>
+                    </div>
+                </div>
+
+                <div class="social-proof">
+                    <div class="avatar-group">
+                        <span class="avatar av-gold">DS</span>
+                        <span class="avatar av-green">RA</span>
+                        <span class="avatar av-cream">MS</span>
+                        <span class="avatar av-cream">FH</span>
+                    </div>
+                    <div class="proof-text">
+                        <strong>Disukai banyak kolektor</strong>
+                        <span>oleh pecinta wastra Pekanbaru & wisatawan</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="image-card">
+                    <img id="sliderImage" src="images/PucukRupa.png" alt="Pucuk Rupa Rumah Tenun Kampung Bandar">
+                </div>
+
+                <div class="slider-controls">
+                    <div class="dots" id="sliderDots">
+                        <span class="dot active" onclick="changeSlide(0)"></span>
+                        <span class="dot" onclick="changeSlide(1)"></span>
+                        <span class="dot" onclick="changeSlide(2)"></span>
+                        <span class="dot" onclick="changeSlide(3)"></span>
+                        <span class="dot" onclick="changeSlide(4)"></span>
+                    </div>
+                    <button class="next-btn" onclick="nextSlide()" aria-label="Gambar Selanjutnya">
+                        <i class='bx bx-chevron-right'></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://www.instagram.com/rumahtenunkampungbandar/" target="_blank" rel="noopener noreferrer" class="floating-ig" title="Hubungi via Instagram">
+        <i class='bx bxl-instagram'></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.info-box {
+    background-color: var(--white);
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid #E5E5D8;
+}
+
+.stars {
+    color: var(--gold-accent);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.quote {
+    font-style: italic;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+}
+
+.reviewer strong {
+    display: block;
+    color: var(--text-dark);
+}
+
+.reviewer span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 968px) {
+    .grid-3 { grid-template-columns: 1fr; }
+}

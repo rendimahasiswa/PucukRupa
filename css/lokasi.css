@@ -1,0 +1,41 @@
+.location-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.info-box {
+    background-color: var(--white);
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid #E5E5D8;
+}
+
+.info-box h3 {
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+}
+
+.info-box p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+}
+
+.map-box {
+    border-radius: 16px;
+    overflow: hidden;
+    min-height: 320px;
+    border: 1px solid #E5E5D8;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+@media (max-width: 968px) {
+    .location-grid { grid-template-columns: 1fr; }
+}
